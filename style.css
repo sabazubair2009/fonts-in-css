@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Fascinate+Inline&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dynalight&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dynalight&family=Knewave&display=swap');
+
+
+
+
+
+*{
+    background-color: lightpink;
+}
+h1{
+    text-decoration: underline;
+    text-align: center;
+ font-family: "Fascinate Inline", system-ui;
+ color: deeppink;
+ text-transform: capitalize;
+}
+.para-1{
+        font-family: "Dynalight", cursive;
+        color: rgb(205, 49, 132);
+        font-size: 25px;                                                                                                                                                               
+
+}
+h2{
+    /* text-decor double is not working */
+    text-decoration: double;
+
+    /* ------ */
+    font-family: "Fascinate Inline", system-ui;
+    color: deeppink;
+}
+.para-2{
+font-family: "Dynalight", cursive;
+color: rgb(205, 45, 130);
+font-size: 25px;
+
+}
+h3{
+
+    /* double wala b ni horha  */
+    text-decoration: double;
+    color: deeppink;
+  font-family: "Knewave", system-ui;
+}
